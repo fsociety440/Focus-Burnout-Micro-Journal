@@ -35,11 +35,7 @@ OPENROUTER_MODELS: list[str] = [
     m.strip()
     for m in os.getenv(
         "OPENROUTER_MODELS",
-        (
-            "meta-llama/llama-3.3-70b-instruct:free,"
-            "google/gemma-4-27b-it:free,"
-            "google/gemma-3-12b-it:free"
-        ),
+        "openrouter/auto"
     ).split(",")
     if m.strip()
 ]
